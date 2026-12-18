@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Color Palette Generator</title>
+
+    <link rel="stylesheet" href="/style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="layout">
+      <div id="sidebar-container"></div>
+
+<main class="container image-page">
+
+    <h3>Palette From Image</h3>
+
+    <p>Upload an image to extract its color palette.</p>
+
+    <div class="upload-section">
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+        />
+    </div>
+
+    <div class="preview-section">
+        <h4>Image Preview</h4>
+        <img
+            id="uploadedPreview"
+            alt="Uploaded image preview"
+            style="display:none;"
+        />
+    </div>
+
+    <div id="paletteContainer"></div>
+
+    <div class="image-buttons">
+
+        <button id="generateImagePalette">
+            Generate Palette
+        </button>
+
+        <button id="exportPalette">
+            Export Palette
+        </button>
+
+    </div>
+
+</main>
+
+    </div>
+
+    <script src="/sidebar.js"></script>
+    <script src="/main.js"></script>
+  </body>
+</html>
