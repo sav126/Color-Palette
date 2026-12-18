@@ -7,9 +7,9 @@ const sidebar = `
     </header>
 
     <nav>
-      <a href="/index.html">Palette From Image</a>
+      <a href="./index.html">Palette From Image</a>
 
-      <a href="/random.html">Random Palette</a>
+      <a href="./random.html">Random Palette</a>
     </nav>
 
   </aside>
